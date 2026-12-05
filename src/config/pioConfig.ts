@@ -11,7 +11,7 @@ export const pioConfig: PioConfig = {
 	hiddenOnMobile: true, // 默认在移动设备上隐藏
 	hideAboutMenu: false, // 隐藏内置 About 菜单按钮
 	dialog: {
-		welcome: "欢迎来到雾屿工坊～", // 欢迎词
+		welcome: "欢迎来到千抚の小站～", // 欢迎词
 		touch: [
 			"今天也要好好看教程哦",
 			"别戳啦，会害羞的",
