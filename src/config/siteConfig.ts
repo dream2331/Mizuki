@@ -5,7 +5,7 @@ const SITE_LANG = "zh_CN"; // 语言代码，例如：'en', 'zh_CN', 'ja' 等。
 
 export const siteConfig: SiteConfig = {
 	title: "千抚Yukiの小站",
-	subtitle: "二次元 × AI 折腾手记",
+	subtitle: "教程、日记，和一些胡思乱想",
 	siteURL: "https://example.com/", // 请替换为你的站点URL，以斜杠结尾
 	siteStartDate: "2026-12-05", // 站点开始运行日期，用于站点统计组件计算运行天数
 	timeZone: "Asia/Shanghai", // 文章日期使用的 IANA 时区，可改为 Asia/Tokyo、Europe/Berlin 等
@@ -167,9 +167,9 @@ export const siteConfig: SiteConfig = {
 
 			subtitle: [
 				"写点教程，也写点喜欢。",
-				"galgame 的坑，AI 的折腾，都记在这里",
+				"galgame、AI，还有今天发生的小事",
+				"想到什么写什么，不端着",
 				"不租服务器，也能有个像样的家",
-				"今天也把喜欢的东西写下来吧",
 			],
 			typewriter: {
 				enable: true, // 启用副标题打字机效果

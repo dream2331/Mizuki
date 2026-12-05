@@ -132,6 +132,10 @@ export const navBarConfig: NavBarConfig = {
 		LinkPreset.Home,
 		// 预设链接：归档
 		LinkPreset.Archive,
+		// 预设链接：日记
+		LinkPreset.Diary,
+		// 预设链接：时间线
+		LinkPreset.Timeline,
 		// 预设链接：友链
 		LinkPreset.Friends,
 		// 预设链接：关于
