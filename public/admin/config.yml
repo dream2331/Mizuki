@@ -2,7 +2,7 @@ backend:
   name: github
   repo: dream2331/Mizuki
   branch: master
-  base_url: https://mizuki-sepia-zeta.vercel.app
+  base_url: https://qfyuki.top
   auth_endpoint: api/auth
 
 media_folder: public/images
