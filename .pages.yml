@@ -1,0 +1,45 @@
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: posts
+    label: 文章
+    type: collection
+    path: src/content/posts
+    filename: "{primary}.md"
+    view:
+      fields: [title, published, category, draft]
+      primary: title
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: published
+        label: 发布日期
+        type: date
+        required: true
+      - name: description
+        label: 简介
+        type: text
+        required: false
+        description: 显示在文章列表里的一段话
+      - name: category
+        label: 分类
+        type: string
+        default: 日记
+      - name: tags
+        label: 标签
+        type: list
+        default: []
+      - name: draft
+        label: 存为草稿
+        type: boolean
+        default: false
+      - name: body
+        label: 正文
+        type: rich-text
+        options:
+          format: markdown
+          media: false
