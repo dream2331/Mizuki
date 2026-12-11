@@ -44,5 +44,11 @@
 			]
 		}
 	],
-	"cleanUrls": true
+	"cleanUrls": true,
+	"rewrites": [
+		{
+			"source": "/callback",
+			"destination": "/api/callback"
+		}
+	]
 }
