@@ -1,7 +1,3 @@
-import clCover from "../../../assets/music/cover/cl.webp?url";
-import dazbeeCover from "../../../assets/music/cover/dazbee.webp?url";
-import hitoriCover from "../../../assets/music/cover/hitori.webp?url";
-import xryxCover from "../../../assets/music/cover/xryx.webp?url";
 import type { Song } from "./types";
 
 export const STORAGE_KEY_VOLUME = "music-player-volume";
@@ -13,35 +9,67 @@ export const DEFAULT_COVER_URL = "/favicon/favicon.ico";
 export const LOCAL_PLAYLIST: Song[] = [
 	{
 		id: 1,
-		title: "口笛で愛は歌えない",
-		artist: "Dazbee",
-		cover: dazbeeCover,
-		url: "assets/music/url/dazbee.mp3",
-		duration: 241,
+		title: "DESIRE DREAM",
+		artist: "絃鳥",
+		cover: "/assets/desktop-banner/banner-1.webp",
+		url: "/assets/music/url/song1.mp3",
+		duration: 0,
 	},
 	{
 		id: 2,
-		title: "ひとり上手",
-		artist: "Kaya",
-		cover: hitoriCover,
-		url: "assets/music/url/hitori.mp3",
-		duration: 253,
+		title: "白線と未知",
+		artist: "中島由貴",
+		cover: "/assets/desktop-banner/banner-2.webp",
+		url: "/assets/music/url/song2.mp3",
+		duration: 0,
 	},
 	{
 		id: 3,
-		title: "眩耀夜行",
-		artist: "ス리즈ブーケ",
-		cover: xryxCover,
-		url: "assets/music/url/xryx.mp3",
-		duration: 245,
+		title: "檻鶴姫",
+		artist: "霜月はるか",
+		cover: "/assets/desktop-banner/banner-3.webp",
+		url: "/assets/music/url/song3.mp3",
+		duration: 0,
 	},
 	{
 		id: 4,
-		title: "春雷の頃",
-		artist: "22/7",
-		cover: clCover,
-		url: "assets/music/url/cl.mp3",
-		duration: 242,
+		title: "影恋慕",
+		artist: "豚乙女",
+		cover: "/assets/desktop-banner/banner-4.webp",
+		url: "/assets/music/url/song4.mp3",
+		duration: 0,
+	},
+	{
+		id: 5,
+		title: "風花",
+		artist: "NightinWhale / 鹿小丸",
+		cover: "/assets/desktop-banner/banner-5.webp",
+		url: "/assets/music/url/song5.mp3",
+		duration: 0,
+	},
+	{
+		id: 6,
+		title: "眠りゆく芽吹き",
+		artist: "ヰ世界情緒",
+		cover: "/assets/desktop-banner/banner-1.webp",
+		url: "/assets/music/url/song6.mp3",
+		duration: 0,
+	},
+	{
+		id: 7,
+		title: "同じ高みへ",
+		artist: "麻枝准",
+		cover: "/assets/desktop-banner/banner-2.webp",
+		url: "/assets/music/url/song7.mp3",
+		duration: 0,
+	},
+	{
+		id: 8,
+		title: "NOX LUX",
+		artist: "MYTH & ROID",
+		cover: "/assets/desktop-banner/banner-3.webp",
+		url: "/assets/music/url/song8.mp3",
+		duration: 0,
 	},
 ];
 
