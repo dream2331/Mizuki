@@ -4,6 +4,7 @@ published: 2026-12-12
 description: "从原版镜像到整合包、补丁包、CG 包，把 galgame 世界里各种资源形态一次讲明白，看到陌生后缀不再慌。"
 tags: ["galgame", "资源", "入门"]
 category: "Galgame 教程"
+image: "/assets/desktop-banner/banner-3.jpg"
 draft: false
 ---
 

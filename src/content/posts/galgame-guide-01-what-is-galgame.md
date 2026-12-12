@@ -4,6 +4,7 @@ published: 2026-12-12
 description: "从定义、类型到常见术语，把 galgame 这个概念一次讲清楚，顺便拆掉几个新手最容易误解的点。"
 tags: ["galgame", "入门", "术语"]
 category: "Galgame 教程"
+image: "/assets/desktop-banner/banner-2.jpg"
 draft: false
 ---
 

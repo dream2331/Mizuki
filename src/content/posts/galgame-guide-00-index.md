@@ -4,6 +4,7 @@ published: 2026-12-12
 description: "从零开始玩 Galgame 的完整路线：资源类型、去哪找、电脑怎么装、手机怎么跑，一共 21 篇，新手照着走就行。"
 tags: ["galgame", "教程", "总目录"]
 category: "Galgame 教程"
+image: "/assets/desktop-banner/banner-1.jpg"
 draft: false
 ---
 

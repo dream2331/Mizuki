@@ -4,6 +4,7 @@ published: 2026-12-12
 description: "怎么判断一个 galgame 安装包干不干净，病毒、捆绑、挖矿、钓鱼的常见套路，以及一套可复制的检查流程。"
 tags: ["galgame", "安全", "教程"]
 category: "Galgame 教程"
+image: "/assets/desktop-banner/banner-1.jpg"
 draft: false
 ---
 

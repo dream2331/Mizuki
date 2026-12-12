@@ -4,6 +4,7 @@ published: 2026-12-12
 description: "玩 galgame 到底要什么配置，DirectX、VC 运行库、.NET 怎么一次装齐，配置不够怎么办。"
 tags: ["galgame", "电脑", "运行库"]
 category: "Galgame 教程"
+image: "/assets/desktop-banner/banner-2.jpg"
 draft: false
 ---
 

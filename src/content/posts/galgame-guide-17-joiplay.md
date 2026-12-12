@@ -4,6 +4,7 @@ published: 2026-12-12
 description: "JoiPlay 是安卓上运行 Ren'Py 和 RPG Maker 游戏的模拟器，插件丰富、配置灵活。安装、插件、导入、常见报错完整讲。"
 tags: ["galgame", "手机", "JoiPlay", "模拟器"]
 category: "Galgame 教程"
+image: "/assets/desktop-banner/banner-3.jpg"
 draft: false
 ---
 

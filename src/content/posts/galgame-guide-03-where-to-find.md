@@ -4,6 +4,7 @@ published: 2026-12-12
 description: "正版渠道、汉化组、论坛、资源站分别是什么性质，怎么判断一个渠道靠不靠谱，以及哪些红线不能踩。"
 tags: ["galgame", "资源", "渠道"]
 category: "Galgame 教程"
+image: "/assets/desktop-banner/banner-4.jpg"
 draft: false
 ---
 

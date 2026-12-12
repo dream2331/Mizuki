@@ -4,6 +4,7 @@ published: 2026-12-12
 description: "从原版镜像到免安装整合包，三种 galgame 资源各自的安装方式，含光盘镜像挂载、安装路径选择、安装失败的排查。"
 tags: ["galgame", "安装", "教程"]
 category: "Galgame 教程"
+image: "/assets/desktop-banner/banner-3.jpg"
 draft: false
 ---
 

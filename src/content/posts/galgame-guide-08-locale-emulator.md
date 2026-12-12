@@ -4,6 +4,7 @@ published: 2026-12-12
 description: "日文游戏乱码的根本原因是编码不匹配，Locale Emulator 是最好用的解决方案。从下载安装到右键启动、快捷方式、常见报错，全部讲透。"
 tags: ["galgame", "转区", "Locale Emulator", "工具"]
 category: "Galgame 教程"
+image: "/assets/desktop-banner/banner-4.jpg"
 draft: false
 ---
 
