@@ -176,7 +176,7 @@ export const siteConfig: SiteConfig = {
 
 		homeText: {
 			enable: true,
-			title: "千抚の星海",
+			title: "千抚の二次元博客",
 			switchable: true,
 
 			subtitle: [
