@@ -5,7 +5,19 @@ const SITE_LANG = "zh_CN"; // 语言代码，例如：'en', 'zh_CN', 'ja' 等。
 
 export const siteConfig: SiteConfig = {
 	title: "千抚Yukiの小站",
-	subtitle: "教程、日记，和一些胡思乱想",
+	subtitle: "galgame 教程、AI 部署和二次元日记",
+	keywords: [
+		"千抚Yuki",
+		"galgame教程",
+		"galgame汉化",
+		"galgame安装",
+		"AI部署教程",
+		"Ollama",
+		"本地大模型",
+		"二次元博客",
+		"个人博客",
+		"日记",
+	],
 	siteURL: "https://qfyuki.top/", // 请替换为你的站点URL，以斜杠结尾
 	siteStartDate: "2026-12-05", // 站点开始运行日期，用于站点统计组件计算运行天数
 	timeZone: "Asia/Shanghai", // 文章日期使用的 IANA 时区，可改为 Asia/Tokyo、Europe/Berlin 等
