@@ -59,7 +59,7 @@ class MusicPlayerStore {
 			duration: 0,
 			volume: 0.7,
 			isMuted: false,
-			isShuffled: false,
+			isShuffled: true,
 			isRepeating: 0,
 			showPlaylist: false,
 			errorMessage: "",
@@ -347,7 +347,10 @@ class MusicPlayerStore {
 		if (this.state.playlist.length === 0) {
 			this.showError("本地播放列表为空");
 		} else {
-			this.selectSong(this.state.playlist[0], false);
+			const randomIndex = Math.floor(
+				Math.random() * this.state.playlist.length,
+			);
+			this.selectSong(this.state.playlist[randomIndex], false);
 		}
 	}
 
