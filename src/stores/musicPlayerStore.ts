@@ -111,6 +111,9 @@ class MusicPlayerStore {
 		this.loadVolumeFromStorage();
 		this.registerInteractionHandler();
 		await this.loadPlaylist();
+		if (musicPlayerConfig.autoplay && this.state.playlist.length > 0) {
+			this.play();
+		}
 	}
 
 	private setupAudioListeners(): void {

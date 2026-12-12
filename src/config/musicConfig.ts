@@ -6,6 +6,7 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 	showFloatingPlayer: true, // 显示悬浮播放器 UI
 	floatingEntryMode: "fab", // 悬浮入口模式："default" 为独立悬浮播放器，"fab" 为集成到通用 FAB 组
 	mode: "meting", // 音乐播放器模式，可选 "local" 或 "meting"
+	autoplay: true, // 打开页面自动播放（浏览器拦截时，用户第一次点击后会自动接上）
 	meting_api:
 		"https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&auth=:auth&r=:r", // Meting API 地址
 	id: "3212829478", // 歌单ID
