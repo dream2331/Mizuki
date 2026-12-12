@@ -4,7 +4,7 @@ published: 2026-12-12
 description: "种子、网盘、直链怎么下，分卷压缩怎么解，密码和乱码文件名怎么处理，一篇讲完下载解压的全部坑。"
 tags: ["galgame", "解压", "教程"]
 category: "Galgame 教程"
-image: "/assets/desktop-banner/banner-5.jpg"
+image: "/assets/desktop-banner/banner-5.webp"
 draft: false
 ---
 

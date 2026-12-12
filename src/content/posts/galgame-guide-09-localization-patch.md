@@ -4,7 +4,7 @@ published: 2026-12-12
 description: "汉化补丁怎么装、装完为什么还有乱码、补丁和游戏版本对不上会怎么样，以及补丁安装的完整排错流程。"
 tags: ["galgame", "汉化", "补丁"]
 category: "Galgame 教程"
-image: "/assets/desktop-banner/banner-5.jpg"
+image: "/assets/desktop-banner/banner-5.webp"
 draft: false
 ---
 

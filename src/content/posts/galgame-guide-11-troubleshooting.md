@@ -4,7 +4,7 @@ published: 2026-12-12
 description: "乱码、闪退、黑屏、缺 dll、杀软误杀、存档丢失……把 galgame 最常见的二十几种报错一次讲完，按症状查解决方案。"
 tags: ["galgame", "报错", "排错"]
 category: "Galgame 教程"
-image: "/assets/desktop-banner/banner-2.jpg"
+image: "/assets/desktop-banner/banner-2.webp"
 draft: false
 ---
 

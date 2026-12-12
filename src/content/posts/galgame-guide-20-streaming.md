@@ -4,7 +4,7 @@ published: 2026-12-12
 description: "电脑跑游戏、手机当屏幕，什么游戏都能玩。Sunshine + Moonlight 和 Parsec 的完整配置步骤，局域网和外网分别怎么弄。"
 tags: ["galgame", "串流", "手机", "工具"]
 category: "Galgame 教程"
-image: "/assets/desktop-banner/banner-1.jpg"
+image: "/assets/desktop-banner/banner-1.webp"
 draft: false
 ---
 

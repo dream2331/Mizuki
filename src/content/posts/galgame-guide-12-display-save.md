@@ -4,7 +4,7 @@ published: 2026-12-12
 description: "老游戏在 4K 屏上怎么看得舒服，窗口化、拉伸、缩放工具怎么用，存档怎么备份和迁移，让游玩体验上一个台阶。"
 tags: ["galgame", "画质", "存档", "工具"]
 category: "Galgame 教程"
-image: "/assets/desktop-banner/banner-3.jpg"
+image: "/assets/desktop-banner/banner-3.webp"
 draft: false
 ---
 

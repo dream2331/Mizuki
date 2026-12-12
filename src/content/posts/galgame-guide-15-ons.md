@@ -4,7 +4,7 @@ published: 2026-12-12
 description: "ONScripter 是 NScripter 引擎的开源移植，专门对付 2000 年代那批老 galgame。哪些能玩、怎么装、怎么导资源，一次讲完。"
 tags: ["galgame", "手机", "ONS", "模拟器"]
 category: "Galgame 教程"
-image: "/assets/desktop-banner/banner-1.jpg"
+image: "/assets/desktop-banner/banner-1.webp"
 draft: false
 ---
 

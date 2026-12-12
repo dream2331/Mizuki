@@ -4,7 +4,7 @@ published: 2026-12-12
 description: "把 PC 版游戏搬到手机要改什么，手机上的乱码、字体、存档路径、压缩包处理，这一篇把手机端的杂症一次收尾。"
 tags: ["galgame", "手机", "乱码", "转换"]
 category: "Galgame 教程"
-image: "/assets/desktop-banner/banner-4.jpg"
+image: "/assets/desktop-banner/banner-4.webp"
 draft: false
 ---
 

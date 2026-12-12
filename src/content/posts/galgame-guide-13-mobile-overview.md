@@ -4,7 +4,7 @@ published: 2026-12-12
 description: "安卓和 iOS 各自能玩到什么程度，四大模拟器方案分别适合什么游戏，手机玩的优势和坑一次说清。"
 tags: ["galgame", "手机", "模拟器", "总览"]
 category: "Galgame 教程"
-image: "/assets/desktop-banner/banner-4.jpg"
+image: "/assets/desktop-banner/banner-4.webp"
 draft: false
 ---
 

@@ -4,7 +4,7 @@ published: 2026-12-12
 description: "Winlator 让安卓手机直接运行 Windows 程序，是玩不了 Kirikiri/Ren'Py 的游戏时的最后手段。配置、性能预期、常见坑一次讲完。"
 tags: ["galgame", "手机", "Winlator", "模拟器"]
 category: "Galgame 教程"
-image: "/assets/desktop-banner/banner-2.jpg"
+image: "/assets/desktop-banner/banner-2.webp"
 draft: false
 ---
 

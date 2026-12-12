@@ -4,7 +4,7 @@ published: 2026-12-12
 description: "Galgame 圈常见缩写、术语、工具软件、网站类型的一站式速查表，遇到不懂的词回来翻。"
 tags: ["galgame", "术语", "工具", "速查"]
 category: "Galgame 教程"
-image: "/assets/desktop-banner/banner-2.jpg"
+image: "/assets/desktop-banner/banner-2.webp"
 draft: false
 ---
 

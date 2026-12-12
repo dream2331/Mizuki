@@ -4,7 +4,7 @@ published: 2026-12-12
 description: "为什么有的游戏要转区、有的不用，为什么有的游戏能上手机、有的不行，答案都在引擎里。认引擎的实用方法和各引擎的脾气。"
 tags: ["galgame", "引擎", "进阶"]
 category: "Galgame 教程"
-image: "/assets/desktop-banner/banner-1.jpg"
+image: "/assets/desktop-banner/banner-1.webp"
 draft: false
 ---
 

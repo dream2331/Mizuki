@@ -4,7 +4,7 @@ published: 2026-12-12
 description: "Kirikiroid2 是目前安卓上玩日式 galgame 最成熟的方案。从安装、导入游戏、汉化补丁、字体乱码到存档管理，完整流程。"
 tags: ["galgame", "手机", "Kirikiroid2", "模拟器"]
 category: "Galgame 教程"
-image: "/assets/desktop-banner/banner-5.jpg"
+image: "/assets/desktop-banner/banner-5.webp"
 draft: false
 ---
 

@@ -4,7 +4,7 @@ published: 2026-12-12
 description: "iPhone 上没有官方 galgame 模拟器，但不是完全没路。官方手机版、串流、云电脑、越狱方案各自的风险和适用情况。"
 tags: ["galgame", "手机", "iOS"]
 category: "Galgame 教程"
-image: "/assets/desktop-banner/banner-5.jpg"
+image: "/assets/desktop-banner/banner-5.webp"
 draft: false
 ---
 
